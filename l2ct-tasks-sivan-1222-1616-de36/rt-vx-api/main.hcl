@@ -4,7 +4,9 @@ resource "lab" "l2ct" {
   layout      = resource.layout.main
   settings {
     timelimit {
-      duration = "45m"
+      duration   = "45m"
+      extend     = "5m"
+      show_timer = true
     }
   }
   content {
@@ -21,6 +23,10 @@ resource "lab" "l2ct" {
       page "p03" {
         title     = "Step 3"
         reference = resource.page.p03
+      }
+      page "p04" {
+        title     = "Step 4"
+        reference = resource.page.p04
       }
     }
   }
